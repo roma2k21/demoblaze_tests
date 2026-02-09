@@ -1,0 +1,5 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","2497","Проверка выхода из системы","tests","Tue Feb 10 01:12:31 MSK 2026","passed","Tue Feb 10 01:12:33 MSK 2026","TestMainPage","test_main_page","",""
+"","39","Проверка, что главная страница отображается корректно","tests","Tue Feb 10 01:12:15 MSK 2026","passed","Tue Feb 10 01:12:15 MSK 2026","TestMainPage","test_main_page","",""
+"","1396","Проверка входа в систему","tests","Tue Feb 10 01:12:25 MSK 2026","passed","Tue Feb 10 01:12:27 MSK 2026","TestMainPage","test_main_page","",""
+"","2678","Проверка входа в систему","tests","Tue Feb 10 01:12:19 MSK 2026","passed","Tue Feb 10 01:12:21 MSK 2026","TestMainPage","test_main_page","",""
